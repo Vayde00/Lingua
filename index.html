@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#171b3d">
+    <title>LINGUA | Grade 8 English Learning Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="shell">
+        <aside class="sidebar" id="sidebar">
+            <a class="brand" href="#" data-page="home"><span
+                    class="logo">L<span>·</span></span><span><b>LINGUA</b><small>GRADE 8 ENGLISH HUB</small></span></a>
+            <div class="track-box"><label for="trackSelect">LEARNING TRACK</label><select id="trackSelect">
+                    <option value="regular">El Moasser English</option>
+                    <option value="hello">Hello! Plus</option>
+                </select><small id="trackHint"></small></div>
+            <nav>
+                <div class="nav-label">LEARNING SPACE</div>
+                <button class="nav active" data-page="home">⌂ <span>Home</span></button>
+                <button class="nav" data-page="lessons">▤ <span>Lessons</span></button>
+                <button class="nav" data-page="grammar">Aa <span>Grammar Academy</span></button>
+                <button class="nav" data-page="vocabulary">✦ <span>Vocabulary</span></button>
+                <button class="nav" data-page="reading">▧ <span>Reading Lab</span></button>
+                <button class="nav" data-page="writing">✎ <span>Writing Studio</span></button>
+                <button class="nav" data-page="literature">▥ <span>Literature</span></button>
+                <div class="nav-label space">PRACTICE & RESULTS</div>
+                <button class="nav" data-page="quizzes">✓ <span>Exam Centre</span></button>
+                <button class="nav" data-page="progress">◔ <span>My Progress</span></button>
+            </nav>
+            <div class="creator"><b>✦</b><span><strong>Made for curious minds</strong><small>Created by
+                        Omar</small></span></div>
+        </aside>
+        <main>
+            <header><button id="mobileMenu" class="mobile">☰</button>
+                <div class="crumb">LINGUA <i>/</i> <b id="crumb">Home</b></div><input id="search"
+                    placeholder="Search units, grammar, vocabulary..."><span class="avatar">G8</span>
+            </header>
+            <section id="app"></section>
+            <footer>LINGUA · Grade 8 English Learning Hub <span>Created by Omar ♥</span></footer>
+        </main>
+    </div>
+    <div id="toast" class="toast"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
